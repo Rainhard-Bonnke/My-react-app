@@ -1,13 +1,11 @@
 {
-  "name": "fullstack-react-seed",
+  "name": "my-react-app",
   "version": "1.0.0",
-  "description": "fullstack-react-seed",
-  "homepage": "",
-  "private": true,
+  "description": "A starter full-stack React + Redux application",
+  "homepage": "https://github.com/Rainhard-Bonnke/My-react-app",
+  "private": false,
   "author": {
-    "name": "Yaniv Efraim",
-    "email": "yanivef@wix.com",
-    "url": ""
+    "name": "Reinhard Bonnke"
   },
   "scripts": {
     "start": "yoshi start",
@@ -38,6 +36,10 @@
     "react-redux": "^4.4.5",
     "redux": "^3.5.2",
     "redux-thunk": "^2.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rainhard-Bonnke/My-react-app.git"
   },
   "babel": {
     "presets": [

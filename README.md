@@ -1,17 +1,15 @@
-#React Fullstack Seed
+# My React App
 
-[![Build Status](https://travis-ci.org/wix/react-fullstack-seed.svg?branch=master)](https://travis-ci.org/wix/react-fullstack-seed)
+[![Build Status](https://travis-ci.org/Rainhard-Bonnke/My-react-app.svg?branch=master)](https://travis-ci.org/Rainhard-Bonnke/My-react-app)
 
-This is a basic seed project for react js fullstack applications (work in progress)
+A starter full-stack React + Redux application, based on the react-fullstack-seed. Use this as a foundation to build universal React apps with server-side rendering, Redux state, and tests.
 
-##installation
+## Installation
 
-Git clone this repository and:
+Clone the repository and install dependencies:
 
-```bash
-npm i
-
-wixclean
+```powershell
+npm install
 ```
 ##build
 
@@ -24,18 +22,18 @@ npm run build
 npm test
 ```
 
-##start
+## Start
 
-```bash
+```powershell
 npm start
 ```
 
-###TBD:
+### TODO
 
-* Add e2e tests
+* Add E2E tests
 * Add generator
-* Add universal seed
-* Add client only seed
+* Improve server-side rendering examples
+* Add client-only example
 
 ##Features
 
